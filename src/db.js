@@ -26,4 +26,11 @@ const posts = [
     ]
   }
 ];
+
+export const reactions = [
+  { id: 1, title: "Like" },
+  { id: 2, title: "Love" },
+  { id: 3, title: "Wow" },
+  { id: 4, title: "Sad" }
+]
 export default posts    
